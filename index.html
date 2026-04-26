@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Country Info Finder</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">REST Countries API Project</p>
+      <h1>Country Info Finder</h1>
+      <p class="hero-text">
+        Search for a country and view its flag, capital, population, region, currency, and languages.
+      </p>
+
+      <form id="country-form" class="search-form">
+        <label for="country-input">Country name</label>
+        <div class="input-row">
+          <input
+            id="country-input"
+            type="text"
+            placeholder="Example: Japan, Mexico, Canada"
+            autocomplete="off"
+          />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <p id="status-message" class="status-message" aria-live="polite">
+        Search for a country to get started.
+      </p>
+    </section>
+
+    <article class="country-card" aria-labelledby="country-name">
+      <img
+        id="country-flag"
+        class="country-flag"
+        src="https://flagcdn.com/w320/jp.png"
+        alt="Flag of Japan"
+      />
+
+      <div class="country-content">
+        <h2 id="country-name">Japan</h2>
+
+        <dl class="country-details">
+          <div>
+            <dt>Capital</dt>
+            <dd id="country-capital">Tokyo</dd>
+          </div>
+
+          <div>
+            <dt>Population</dt>
+            <dd id="country-population">125,700,000</dd>
+          </div>
+
+          <div>
+            <dt>Region</dt>
+            <dd id="country-region">Asia</dd>
+          </div>
+
+          <div>
+            <dt>Subregion</dt>
+            <dd id="country-subregion">Eastern Asia</dd>
+          </div>
+
+          <div>
+            <dt>Currency</dt>
+            <dd id="country-currency">Japanese yen</dd>
+          </div>
+
+          <div>
+            <dt>Languages</dt>
+            <dd id="country-languages">Japanese</dd>
+          </div>
+        </dl>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
